@@ -1,0 +1,2 @@
+1. [Database Scheme](https://github.com/andrerolfs/genericdatabase/tree/master/src/main/java/com/wartbar/genericdb/model)
+2. [REST API](https://github.com/andrerolfs/genericdatabase/tree/master/src/main/java/com/wartbar/spring/rest)
