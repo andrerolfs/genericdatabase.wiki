@@ -1,0 +1,1 @@
+[My blog on my domain - www.wartbar.de](http://www.wartbar.de)
